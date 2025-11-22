@@ -7,7 +7,7 @@ The plugin allows you to:
 - Create and remove WR channels (or as I also call them, "categories").
 - Give yourself a specific activator (selectable from a menu), which you use to activate the signs that then transform into a redstone torch and function like a normal redstone torch.
 - The plugin has undergone a complete rework and is made from scratch compared to the Nice Wireless Redstone plugin.
-
+---
 - ✅ Works with residence-management plugins (Players cannot destroy your WR if it's located inside a residence).
 - ✅ Optimized
 - ✅ Completely free
